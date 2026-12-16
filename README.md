@@ -1,0 +1,1 @@
+# affordable-store-bot2
